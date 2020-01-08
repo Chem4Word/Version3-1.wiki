@@ -5,4 +5,4 @@ This wiki is intended for people working on the development of Chem4Word.  If yo
 # Useful Links
 ## [Beta-Testing Guide](https://github.com/Chem4Word/Version3-1/wiki/Beta-testing-Guide-for-Version-3.1-(Chem4Word-2020))
 
-This will tell you how to go about beta testing Chem4Word.
+This will tell you everything you need to know about beta-testing Chem4Word.  Please read this before you start.
