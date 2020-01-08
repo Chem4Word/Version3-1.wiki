@@ -39,7 +39,7 @@ This is what ACME looks like in action:
 
 # Getting Started
 This is what you need to do:
-1. Download Chem4Word beta from <<download link>>
+1. Download Chem4Word beta from [the releases page](https://github.com/Chem4Word/Version3-1/releases)
 2. Install it on a fresh machine if at all possible.  If you cannot do this, then you will need to upgrade Chem4Word V3 to v 2020 (V3.1).  Uninstall is only required if you wish to revert to V3 of the Add-in.
 3. _Read the bundled User Manual_!  This will show you how Chem4Word has changed from the old version.  And it will save you a _lot_ of wasted time!
 4. Configure your installation to use ACME through the Options dialogue.
