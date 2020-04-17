@@ -6,11 +6,13 @@ When we develop software we test in-house before anything else.  We identify and
 
 Beta-testing allows _you_, the customer, to validate our product and to help us to improve it.  We want to find out how it performs in a real environment.  This reduces the risk of failure and allows the customer to have a say in shaping the final product.
 
-There will be three beta-testing phases running for a minimum of 4 weeks each, commencing on
+There will five beta-testing phases running for a minimum of 4 weeks each, commencing on
 
 - 20<sup>th</sup> Jan 2020
 - 20<sup>th</sup> Feb 2020
 - 20<sup>th</sup> March 2020
+- 20<sup>th</sup> April 2020
+- 20<sup>th</sup> May 2020
 
 During each phase, there may be more than one version of the software released. _Please ensure that you update when the system says there are updates available!_
 
